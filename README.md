@@ -24,9 +24,9 @@ I’m a **Senior Product Owner & Business Analyst** with **5+ years of experienc
 I specialize in requirements elicitation, stakeholder alignment, BRDs, PRDs, user stories, acceptance criteria, and process modeling within **Agile/Scrum** teams.  
 Acting as the bridge between executive stakeholders, UX, and engineering, I focus on practical product discovery, backlog prioritization, and reliable end-to-end delivery.
 
-- 🔭 **Currently working on:** Product discovery, backlog strategy, multi-seller workflows & end-to-end delivery  
-- 🌱 **Currently learning:** Deeper product experimentation, lifecycle automation & SDLC governance  
-- 💼 **Open to:** Senior Product Owner • Product Owner • Business Analyst roles & advisory collaborations  
+- 🔭 **Currently working on:** Product discovery, backlog strategy, commerce workflows & automation 
+- 🌱 **Currently learning:** AI-native Product Management & AI in Industries
+- 💼 **Open to:** Business Analyst • Product Owner • Product Manager roles & advisory collaborations  
 - 📫 **Reach me at:** **andaleebkhog@gmail.com**
 
 </div>
@@ -54,10 +54,8 @@ Acting as the bridge between executive stakeholders, UX, and engineering, I focu
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=andaleebkhogli&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=false&count_private=false&theme=dark&hide_border=true" height="150" alt="stats graph" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=andaleebkhogli&theme=dark&hide_border=true" height="150" alt="streak graph" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andaleebkhogli&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true" height="150" alt="languages graph" />
+[![Profile Views](https://komarev.com/ghpvc/?username=andaleebkhogli&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/andaleebkhogli)
+[![GitHub Followers](https://img.shields.io/github/followers/andaleebkhogli?style=social)](https://github.com/andaleebkhogli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/andaleeb-khogli)
 
 </div>
