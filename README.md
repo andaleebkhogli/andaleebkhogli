@@ -1,5 +1,5 @@
 <h1 align="center">Hello, I'm Andaleeb Khogli</h1>
-<h3 align="center"> Business Analyst</h3>
+<h3 align="center">Senior Product Owner & Business Analyst</h3>
 
 <div align="center">
 
@@ -18,17 +18,15 @@
 
 </div>
 
-<img align="right" height="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnk0dDBqYTNoazNkdWVudG01NmEydmp2ejJ4dW9kM2I5YnhrN2MydyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VHI6svvhu5xuqzyAoM/giphy.gif" alt="data gif"/>
-
 <div align="left">
 
-I’m a **Business Analyst** passionate about **Business Intelligence, analytics, and data-driven problem-solving**.  
-With strong enthusiasm for **mathematics, statistics, and management of information systems**, I enjoy transforming raw data into clear insights that improve decision-making and guide business strategy.  
-I'm currently growing toward a **Business Intelligence Analyst** role by strengthening my skills in visualization, SQL, dashboarding, and BI architecture.
+I’m a **Senior Product Owner & Business Analyst** with **5+ years of experience** delivering digital products and operational workflows across **B2B FMCG, e-commerce, and healthcare**.  
+I specialize in requirements elicitation, stakeholder alignment, BRDs, PRDs, user stories, acceptance criteria, and process modeling within **Agile/Scrum** teams.  
+Acting as the bridge between executive stakeholders, UX, and engineering, I focus on practical product discovery, backlog prioritization, and reliable end-to-end delivery.
 
-- 🔭 **Currently working on:** Interactive dashboards, data stories, process analysis & actionable insights  
-- 🌱 **Currently learning:** Advanced Power BI modeling, SQL optimization & BI development best practices  
-- 💼 **Open to:** Product Owner • Business Analyst • Data Analyst • BI Developer roles & collaborations  
+- 🔭 **Currently working on:** Product discovery, backlog strategy, multi-seller workflows & end-to-end delivery  
+- 🌱 **Currently learning:** Deeper product experimentation, lifecycle automation & SDLC governance  
+- 💼 **Open to:** Senior Product Owner • Product Owner • Business Analyst roles & advisory collaborations  
 - 📫 **Reach me at:** **andaleebkhog@gmail.com**
 
 </div>
@@ -37,17 +35,17 @@ I'm currently growing toward a **Business Intelligence Analyst** role by strengt
 
 ## 🛠️ Tech Stack
 
-### Databases & BI Tools  
+### Product, Delivery & Documentation  
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="jira logo" />
   <img width="12" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="40" alt="powerbi logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original.svg" height="40" alt="confluence logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="jira logo" />
 </div>
 
 ---
@@ -61,12 +59,5 @@ I'm currently growing toward a **Business Intelligence Analyst** role by strengt
 <img src="https://nirzak-streak-stats.vercel.app/?user=andaleebkhogli&theme=dark&hide_border=true" height="150" alt="streak graph" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andaleebkhogli&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true" height="150" alt="languages graph" />
-
-</div>
-
----
-
-<div align="center">
-  
 
 </div>
